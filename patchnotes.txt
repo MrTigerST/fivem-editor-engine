@@ -1,4 +1,9 @@
-V. 1.0.1.5
+V. 1.0.1.6
 
 
-- Server connection fix.
+- New server: fee.mrtigerst.dev.
+- Login, profile picture, verified badge, news, threads and PYIDFEE adapted to the new server.
+- Login errors now show the real reason (unknown key, different device, ban).
+- No more unhandled exceptions when the server cannot be reached.
+- Special characters in threads and reports are sent correctly.
+- Fixed accented characters in the texts sent by the server.
