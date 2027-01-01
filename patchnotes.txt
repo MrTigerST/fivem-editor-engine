@@ -1,9 +1,5 @@
-V. 1.0.1.6
+V. 1.0.1.7
 
 
-- New server: fee.mrtigerst.dev.
-- Login, profile picture, verified badge, news, threads and PYIDFEE adapted to the new server.
-- Login errors now show the real reason (unknown key, different device, ban).
-- No more unhandled exceptions when the server cannot be reached.
-- Special characters in threads and reports are sent correctly.
-- Fixed accented characters in the texts sent by the server.
+- New Discord server: https://discord.gg/yB2AcGtG3U
+- The software can now be installed with a setup file.

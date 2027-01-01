@@ -1,6 +1,6 @@
 # fivem-editor-engine
 
-https://discord.gg/6p2Ve2RYgN
+https://discord.gg/yB2AcGtG3U
 
 ***There will be no more updates to the software, so the repository will be archived.***
 
